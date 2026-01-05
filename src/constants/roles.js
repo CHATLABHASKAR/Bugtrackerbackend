@@ -1,0 +1,6 @@
+module.exports = {
+  ADMIN: "ADMIN",
+  MANAGER: "MANAGER",
+  DEVELOPER: "DEVELOPER",
+  TESTER: "TESTER"
+};
